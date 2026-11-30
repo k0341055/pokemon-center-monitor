@@ -217,11 +217,23 @@
     },
     {
       "id": "4521329400563",
-      "label": "雪人呆呆獸"
+      "label": "雪人呆呆獸",
+      "info_updated": "2026-11-30T15:34:24+08:00",
+      "title_ja": "ぬいぐるみ ヤドンゆきだるま",
+      "price": "¥2,310",
+      "limit": "お一人様 1点限り",
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329400563/M/0eac01ff8a3f11c26ab869f8b924918077fbbe593c0b0bf2dfb52a2770fa59d1.jpg",
+      "stock": "sold_out"
     },
     {
       "id": "4521329400570",
-      "label": "雪人卡比獸"
+      "label": "雪人卡比獸",
+      "info_updated": "2026-11-30T15:34:24+08:00",
+      "title_ja": "ぬいぐるみ カビゴンゆきだるま",
+      "price": "¥2,310",
+      "limit": "お一人様 1点限り",
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4521329400570/M/4ffdee911c113f084e58da9304e7b02677c7ff8850ac9166e1207c2ad7b96dad.jpg",
+      "stock": "sold_out"
     }
   ],
   "recipients": {
