@@ -59,16 +59,6 @@
       "stock": "sold_out"
     },
     {
-      "id": "4905330033246",
-      "label": "站立咚咚鼠(S)",
-      "info_updated": "2026-11-30T15:35:37+08:00",
-      "title_ja": "ぬいぐるみ(S)　デデンネ",
-      "price": "¥1,980",
-      "limit": "",
-      "image": "https://www.pokemoncenter-online.com/a/img/item/4905330033246/M/48356d7e2646a9522df9f0660375a01363aea0110767922008f19f4cc988972f.jpg",
-      "stock": "sold_out"
-    },
-    {
       "id": "4521329454290",
       "label": "🎁 聖誕準備啾！蓬鬆玩偶 BOX (單盒)",
       "info_updated": "2026-11-30T15:35:37+08:00",
@@ -216,6 +206,16 @@
       "price": "¥2,310",
       "limit": "お一人様 1点限り",
       "image": "https://www.pokemoncenter-online.com/a/img/item/4521329400570/M/4ffdee911c113f084e58da9304e7b02677c7ff8850ac9166e1207c2ad7b96dad.jpg",
+      "stock": "sold_out"
+    },
+    {
+      "id": "4905330033246",
+      "label": "站立咚咚鼠(S)",
+      "info_updated": "2026-11-30T15:35:37+08:00",
+      "title_ja": "ぬいぐるみ(S)　デデンネ",
+      "price": "¥1,980",
+      "limit": "",
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4905330033246/M/48356d7e2646a9522df9f0660375a01363aea0110767922008f19f4cc988972f.jpg",
       "stock": "sold_out"
     }
   ],
