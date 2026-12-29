@@ -79,6 +79,16 @@
       "stock": "sold_out"
     },
     {
+      "id": "4905330040138",
+      "label": "百變怪＆飄飄球 玩偶吊飾",
+      "info_updated": "2026-12-29T02:47:42Z",
+      "title_ja": "マスコット　メタモン＆フワンテ",
+      "price": "¥2,200",
+      "limit": "お一人様 1点限り",
+      "image": "https://www.pokemoncenter-online.com/a/img/item/4905330040138/M/207ae034ad33e766679dc17fede2c9d425c2d6d05b63ca3befc49c61f564d541.jpg",
+      "stock": "sold_out"
+    },
+    {
       "id": "4521329436845",
       "label": "🤍 淺淺丘娃娃（Pokopia 淺色皮卡丘）",
       "info_updated": "2026-12-14T08:47:44+08:00",
@@ -218,16 +228,6 @@
       "price": "¥2,310",
       "limit": "お一人様 1点限り",
       "image": "https://www.pokemoncenter-online.com/a/img/item/4521329400570/M/4ffdee911c113f084e58da9304e7b02677c7ff8850ac9166e1207c2ad7b96dad.jpg",
-      "stock": "sold_out"
-    },
-    {
-      "id": "4905330040138",
-      "label": "百變怪＆飄飄球 玩偶吊飾",
-      "info_updated": "2026-12-29T02:47:42Z",
-      "title_ja": "マスコット　メタモン＆フワンテ",
-      "price": "¥2,200",
-      "limit": "お一人様 1点限り",
-      "image": "https://www.pokemoncenter-online.com/a/img/item/4905330040138/M/207ae034ad33e766679dc17fede2c9d425c2d6d05b63ca3befc49c61f564d541.jpg",
       "stock": "sold_out"
     }
   ],
